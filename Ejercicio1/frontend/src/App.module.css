@@ -1,0 +1,49 @@
+:global(body) {
+    margin: 0;
+    background: #f3f6fa;
+    color: #17283f;
+    font-family: system-ui, sans-serif;
+}
+
+.contenedor {
+    max-width: 50rem;
+    margin: 0 auto;
+    padding: 2rem 1.25rem;
+}
+
+.contenedor input {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 0.5rem;
+    border: 1px solid #687e96;
+    border-radius: 0.4rem;
+    padding: 0.7rem;
+    font: inherit;
+}
+
+.lista {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: 1rem;
+    padding: 0;
+    margin: 1.5rem 0;
+    list-style: none;
+}
+
+.producto {
+    border: 1px solid #cbd7e4;
+    border-radius: 0.5rem;
+    background: white;
+    padding: 1rem;
+    overflow-wrap: anywhere;
+}
+
+.producto h2 {
+    margin: 0;
+    font-size: 1.15rem;
+}
+
+.producto p {
+    margin: 0.5rem 0 0;
+}
